@@ -6,6 +6,7 @@ import { useNavigate } from "react-router-dom";
 
 
 const PostUser = () =>{
+    
     const [formData, setFormData] = useState({
         name: "",
         email: "",
@@ -19,7 +20,7 @@ const PostUser = () =>{
             ...formData,
             [name]:value,
         })
-    }
+    };
 
     const navigate = useNavigate();
 
